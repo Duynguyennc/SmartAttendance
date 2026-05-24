@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732894185868",
+    "project_id": "smart-attendance-bca08",
+    "storage_bucket": "smart-attendance-bca08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732894185868:android:cab100957f26e6a929eea9",
+        "android_client_info": {
+          "package_name": "com.example.smartattendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9TJ_x0swy7zEek837Q47bqn4kXpS3K8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
