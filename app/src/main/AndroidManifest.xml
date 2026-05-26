@@ -34,6 +34,7 @@
             android:name=".ui.scanner.ScannerActivity"
             android:exported="false" >
         </activity>
+        <activity android:name=".ui.auth.RegisterActivity" />
     </application>
 
 </manifest>

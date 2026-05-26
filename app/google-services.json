@@ -12,7 +12,20 @@
           "package_name": "com.example.smartattendance"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "732894185868-84ltmf8kstlnllb965f6237p7dpsitno.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smartattendance",
+            "certificate_hash": "22547ffad369c8326c31d7643d797fac7772f712"
+          }
+        },
+        {
+          "client_id": "732894185868-bp6372af27trpc48govnlitvp3kmk0cg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyA9TJ_x0swy7zEek837Q47bqn4kXpS3K8w"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732894185868-bp6372af27trpc48govnlitvp3kmk0cg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

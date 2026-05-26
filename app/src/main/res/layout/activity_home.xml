@@ -4,33 +4,30 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="24dp"
-    android:gravity="center_horizontal"
-    android:background="#FFFFFF">
+    android:gravity="center">
 
     <TextView
         android:id="@+id/tvWelcome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Xin chào"
-        android:textSize="22sp"
-        android:textStyle="bold"
-        android:layout_marginTop="40dp"
-        android:layout_marginBottom="8dp"
-        android:textColor="#333333"/>
+        android:text="Xin chào!"
+        android:textSize="20sp"
+        android:textStyle="bold" />
 
     <TextView
+        android:id="@+id/tvAttendanceStatus"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hệ thống Smart Attendance sẵn sàng"
-        android:textSize="14sp"
-        android:textColor="#666666"
-        android:layout_marginBottom="80dp"/>
+        android:text="Đang tải dữ liệu chấm công..."
+        android:textSize="16sp"
+        android:textAlignment="center"
+        android:layout_marginTop="24dp" />
 
     <Button
-        android:id="@+id/btnStartAttendance"
+        android:id="@+id/btnStartScanner"
         android:layout_width="200dp"
         android:layout_height="200dp"
-        android:text="BẮT ĐẦU\nĐIỂM DANH"
+        android:text="BẮT ĐẦU\nCHẤM CÔNG"
         android:textSize="18sp"
         android:textStyle="bold"
         android:backgroundTint="#4CAF50"
@@ -39,13 +36,10 @@
         android:layout_marginBottom="40dp"/>
 
     <Button
-        android:id="@+id/btnHistory"
-        android:layout_width="match_parent"
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Xem lịch sử điểm danh"
-        android:textSize="16sp"
-        android:padding="12dp"
-        android:backgroundTint="#2196F3"
-        android:layout_marginTop="20dp"/>
+        android:text="Đăng xuất"
+        android:layout_marginTop="32dp" />
 
 </LinearLayout>

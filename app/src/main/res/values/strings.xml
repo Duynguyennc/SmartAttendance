@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">SmartAttendance</string>
+    <string name="default_web_client_id">732894185868-bp6372af27trpc48govnlitvp3kmk0cg.apps.googleusercontent.com</string>
 </resources>

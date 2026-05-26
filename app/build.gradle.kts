@@ -32,6 +32,10 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+
+    aaptOptions {
+        noCompress("tflite")
+    }
 }
 
 dependencies {
@@ -44,29 +48,31 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 
-    // 1. Firebase (BoM giúp tự động quản lý phiên bản tương thích)
+    // Firebase (BoM giúp tự động quản lý phiên bản tương thích)
     implementation(platform("com.google.firebase:firebase-bom:32.8.0"))
     implementation("com.google.firebase:firebase-auth")
     implementation("com.google.firebase:firebase-firestore")
     implementation("com.google.firebase:firebase-storage")
 
-    // 2. CameraX (Dùng để mở camera và stream hình ảnh)
+    // CameraX (Dùng để mở camera và stream hình ảnh)
     val cameraxVersion = "1.3.3"
     implementation("androidx.camera:camera-core:$cameraxVersion")
     implementation("androidx.camera:camera-camera2:$cameraxVersion")
     implementation("androidx.camera:camera-lifecycle:$cameraxVersion")
     implementation("androidx.camera:camera-view:$cameraxVersion")
 
-    // 3. Google ML Kit (Dùng để nhận diện khuôn mặt và phát hiện chớp mắt - Liveness)
+    // Google ML Kit (Dùng để nhận diện khuôn mặt và phát hiện chớp mắt - Liveness)
     implementation("com.google.mlkit:face-detection:16.1.6")
 
-    // 4. TensorFlow Lite
+    // TensorFlow Lite
     implementation("org.tensorflow:tensorflow-lite:2.14.0")
     implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
 
-    // 5. Thư viện quét mã QR (ZXing)
+    // Thư viện quét mã QR (ZXing)
     implementation("com.journeyapps:zxing-android-embedded:4.3.0")
 
-    // 6. Thư viện Play Services Location (Để lấy tọa độ GPS)
+    // Thư viện Play Services Location (Để lấy tọa độ GPS)
     implementation("com.google.android.gms:play-services-location:21.2.0")
+
+    implementation("com.google.android.gms:play-services-auth:20.7.0")
 }

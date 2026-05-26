@@ -19,7 +19,7 @@
         android:id="@+id/etEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Email (VD: giangvien@uit.edu.vn)"
+        android:hint="Email (VD: nhanvien@gmail.com)"
         android:inputType="textEmailAddress"
         android:padding="16dp"
         android:background="#F5F5F5"
@@ -44,4 +44,39 @@
         android:padding="16dp"
         android:backgroundTint="#2196F3"/>
 
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hoặc:"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        android:layout_gravity="left"
+        android:layout_marginTop="32dp"/>
+
+    <Button
+        android:id="@+id/btnGoogleSignIn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ĐĂNG NHẬP VỚI GOOGLE"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:backgroundTint="#B50721"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chưa có tài khoản?"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        android:layout_gravity="left"
+        android:layout_marginTop="32dp"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ĐĂNG KÝ"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:backgroundTint="#2196F3"/>
 </LinearLayout>
